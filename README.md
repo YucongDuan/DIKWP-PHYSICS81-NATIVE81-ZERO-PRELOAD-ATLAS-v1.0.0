@@ -1,5 +1,7 @@
 # DIKWP-PHYSICS81 NATIVE81 ZERO-PRELOAD ATLAS v1.0.0
 
+Created by Yucong Duan (段玉聪).
+
 This release demotes 81 conventional physics questions to optional aliases and historical navigation. The native core contains only 81 opaque NIDs, the five D/I/K/W/P positions, 405 position payloads, and all 25 directed paths.
 
 ## Run
